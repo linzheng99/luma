@@ -4,6 +4,11 @@
   <p><strong>打开一张，翻看整个文件夹。</strong></p>
   <p>轻量的 macOS 原生看图工具，支持网格选图、双图对比和取色。</p>
   <p>
+    <a href="https://github.com/linzheng99/luma/releases/download/v1.0.0/Luma-1.0.0-macOS-arm64.zip"><strong>下载 Luma 1.0.0（ZIP）</strong></a> ·
+    <a href="https://github.com/linzheng99/luma/releases/tag/v1.0.0">版本说明</a>
+  </p>
+  <p><sub>Apple Silicon · macOS 13 及以上</sub></p>
+  <p>
     <a href="#从访达开始">从访达开始</a> ·
     <a href="#挑出喜欢的照片">挑出喜欢的照片</a> ·
     <a href="#常用快捷键">常用快捷键</a> ·
@@ -14,6 +19,8 @@
 ![Luma 预览海边列车的照片，底部胶片栏显示同一文件夹中的 12 张图片](Docs/images/preview.jpg)
 
 ## 从访达开始
+
+解压后，将 `Luma.app` 拖入「应用程序」。此版本使用本地临时签名，未经 Apple 公证，首次打开时 macOS 可能会提示无法验证开发者。
 
 在访达中右键点一张图片，选「打开方式 → Luma」。用 <kbd>←</kbd> <kbd>→</kbd> 前后翻图，按空格键收起工具栏和底部胶片栏。
 
@@ -60,5 +67,3 @@
 支持 JPEG、PNG、WebP、HEIC、HEIF、AVIF、GIF、TIFF、BMP、ICO、ICNS 和 JPEG 2000 系列。动图只显示首帧，多页图片只显示第一页。超大图片会降低预览分辨率。
 
 Luma 在本地只读浏览图片，旋转、缩放和切换背景都不会改动原文件。关闭窗口即退出，不在菜单栏常驻。
-
-<p align="center"><sub>Luma 1.0 · macOS 13 及以上 · Apple Silicon</sub></p>
